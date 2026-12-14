@@ -1,1 +1,1 @@
-Nice tour of GUI
+Learned how to add files to .gitignore
