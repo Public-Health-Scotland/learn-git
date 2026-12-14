@@ -1,0 +1,1 @@
+Branches are parallel versions of the repo
