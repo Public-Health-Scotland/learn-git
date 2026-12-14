@@ -1,1 +1,1 @@
-very useful and interesting training 
+Learned how to add files to .gitignore
