@@ -1,1 +1,2 @@
-Learned how to add files to .gitignore
+Branches are parallel versions of the repository
+I have fixed the git@ issue :)
