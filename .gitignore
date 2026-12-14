@@ -28,7 +28,7 @@ summary.docx
 *.jpeg
 
 # Excel files
-*.[xX][lL][sS]*
+*.[xX][lL][sS]
 *.[cC][sS][vV]
 
 # SPSS formats

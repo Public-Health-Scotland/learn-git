@@ -1,1 +1,1 @@
-Learnt how to create files from Rstudio interface and track them. 
+Learned how to add files to .gitignore
