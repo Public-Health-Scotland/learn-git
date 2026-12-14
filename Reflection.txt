@@ -1,1 +1,2 @@
-Branches are parallel versions of the repo
+Branches are parallel versions of the repository
+I have https:// instead of git@ that may cause problems.
