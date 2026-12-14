@@ -1,0 +1,1 @@
+Learned how to add files to .gitignore
