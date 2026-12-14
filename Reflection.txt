@@ -1,2 +1,2 @@
 Branches are parallel versions of the repository
-I have https:// instead of git@ that may cause problems.
+I have fixed the git@ issue :)
