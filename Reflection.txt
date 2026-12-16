@@ -1,2 +1,2 @@
-Branches are parallel versions of the repository
-I have fixed the git@ issue :)
+It monday. 
+now its wedensday
